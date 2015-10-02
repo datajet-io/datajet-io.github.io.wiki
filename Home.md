@@ -1,4 +1,4 @@
-Datajet's homepage uses Jekyll, a blog-aware, static site generator. For more info check: [Jekyll](http://jekyllrb.com/)
+Datajet's homepage uses Jekyll, a blog-aware, static site generator. For more info and installation instructions check: [Jekyll](http://jekyllrb.com/)
 
 ## Adding a blog post
 
